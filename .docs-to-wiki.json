@@ -1,0 +1,15 @@
+{
+  "note": "Files written by scripts/docs-to-wiki.mjs",
+  "images": [
+    "images/answer-sheet-dark.png",
+    "images/answer-sheet-light.png",
+    "images/back-up-and-move-your-data/settings-dark.png",
+    "images/back-up-and-move-your-data/settings-light.png",
+    "images/home-dark.png",
+    "images/home-light.png",
+    "images/scores-game-dark.png",
+    "images/scores-game-light.png",
+    "images/teams-result-dark.png",
+    "images/teams-result-light.png"
+  ]
+}
