@@ -26,6 +26,7 @@ The following guides each cover one task:
 
 - [Settings](Settings) — the home screen, the menu, the footer and every option in **Settings**.
 - [Limits](Limits) — how many names, players, rounds, answers, questions and megabytes each tool takes.
+- [Pictures for a quiz made with AI](Pictures-for-a-quiz-made-with-AI) — every way an assistant can name a picture, where Quizzard downloads it from, its licence, and how many pictures are required.
 
 ## About
 
