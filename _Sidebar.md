@@ -15,6 +15,7 @@
 **Reference**
 - [Settings](Settings)
 - [Limits](Limits)
+- [Heroes](Heroes)
 - [Pictures for a quiz made with AI](Pictures-for-a-quiz-made-with-AI)
 
 **About**
