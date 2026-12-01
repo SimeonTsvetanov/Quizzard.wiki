@@ -4,7 +4,7 @@
 
 This page lists the heroes of the quiz player, how a team gets its hero, and what the heroes do on each screen. To choose or switch off heroes, see [Play a quiz](Play-a-quiz).
 
-## The seven heroes
+## The eight heroes
 
 Every hero has a name that is the same in English and Български. The following table lists them in the order of **Choose a hero**.
 
@@ -15,12 +15,13 @@ Every hero has a name that is the same in English and Български. The fo
 | B2 | A grumpy banana | Pelts with bananas; always claps sourly |
 | B3 | A goofy banana with glasses | Pelts with bananas |
 | Resident | A green alien | Fires hearts |
-| Big Quizzard | A duck in a shower cap | Turns round and splashes water |
+| Farty | A duck in a shower cap | Turns round and splashes water |
 | Horny | A unicorn | Fires its horn |
+| Stichy | A stitched teddy bear with a button eye and a stitched X eye | Throws little hearts |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/play-a-quiz/picker-dark.png">
-  <img src="images/play-a-quiz/picker-light.png" alt="The Choose a hero window with the seven heroes and their names; Quizzard is marked chosen." width="640">
+  <img src="images/play-a-quiz/picker-light.png" alt="The Choose a hero window with the eight heroes and their names; Quizzard is marked chosen." width="640">
 </picture>
 
 Each team also has a team colour, shown as a ring under its hero and in its small head. Most heroes also take it in a hat, a cap or clothes, so the same hero looks a little different on each team; B2 and B3 show it in the ring only. A game has 12 team colours, one for each team, so no two teams of a game share one.
@@ -28,23 +29,23 @@ Each team also has a team colour, shown as a ring under its hero and in its smal
 ## How a team gets its hero
 
 - A game starts with 4 teams. Each team gets a hero drawn at random on your device.
-- The first teams get heroes of different kinds: a wizard, a banana, an alien, a duck and a unicorn. At most one banana is among them.
-- The other two bananas come next. From the eighth team on, heroes repeat, the least used first, each in a team colour of its own.
+- The first teams get heroes of different kinds: a wizard, a banana, an alien, a duck, a unicorn and a bear. At most one banana is among them.
+- The other two bananas come next. From the ninth team on, heroes repeat, the least used first, each in a team colour of its own.
 - **Add team** draws a hero by the same rule against the teams already there.
 - Any number of teams can have the same hero. **Choose a hero** never blocks one.
 - A team's name is its hero's name, for example "Resident". If another team has that name, it gets a number: "Resident (2)", then "Resident (3)". Removing a team never renames the others.
 - A name you never typed follows the hero when you change it. A name you typed stays.
 - A game saved before heroes existed gets heroes by the order of its teams, and its names stay.
+- A team of an older saved game that is still called "Big Quizzard", the duck's earlier name, keeps that name, like a name you typed.
 - With **Heroes on stage** off, a team you add is called "Team 5", and so on.
 
 ## Long names
 
-A long team name is kept whole but shown only as far as it fits:
+A team's name is drawn smaller when it is too long for its place:
 
-- In a team name field the end of the name is cut off. In the points entry, the **Leaderboard** list and the **Scores** table it ends in three dots.
-- The default "Big Quizzard" and numbered names such as "Big Quizzard (2)" are long enough for this. With many teams, or on a phone, two such teams can then look alike.
-- To tell teams apart, give them short names of your own.
-- To read a name in full, select its field on **Teams**, and move through it with the arrow keys. A screen reader reads names in full everywhere.
+- Every hero's name shows in full on every screen, also a numbered one such as "Resident (12)", with 2 to 12 teams, on a computer, a TV and a phone. This covers the team name fields on **Teams**, the points entry, the break, the **Leaderboard** list and the heroes' name tags, the tiebreak screens, **A tie for first place** and the final screen.
+- A name you type yourself can be up to 40 characters long. If it does not fit even when drawn smaller, it is shown at its normal size and shortened: in a team name field the end of the name is cut off, and elsewhere it ends in three dots.
+- To read such a name in full, select its field on **Teams**, and move through it with the arrow keys. A screen reader reads names in full everywhere.
 
 ## What the heroes show
 
@@ -53,10 +54,11 @@ The following table lists every screen with heroes, in the order of a game. A he
 | Screen | What the heroes do |
 |---|---|
 | **Teams** | A hero stands beside each team's name, with the team's number on its corner. The host's hero is a button that opens **Choose a hero**. An added team waves, and a renamed team waves a moment after you stop typing. The audience window shows the heroes without the buttons. |
-| **Leaderboard** after a round | The hero stage stands beside the list on a wide screen with up to eight teams. It stands on top of the list from nine teams on, and always on an upright screen such as a phone. It shows places 1 to 5; the list shows every team. A gold "+3" pops up over each hero that gained points. |
+| **Leaderboard** after a round | The hero stage stands beside the list on a wide screen with up to eight teams. It stands on top of the list from nine teams on, and always on an upright screen such as a phone. It shows places 1 to 5, and more when the team on place 5 shares a place of the podium: then every team level with it stands on that block too, with smaller heroes. The list shows every team. Under each hero's name stand its team's points, and a gold "+3" pops up over each hero that gained points. Teams level on points stand together on their place's block, or on its mark on the ground from place 4 on. |
 | Points entry, **Leaderboard** list, **Scores** table and break | A small head in the team's colour stands beside each team's name. In points entry the head hops when a team's points go up. |
-| **A tie for first place** | A hero stands on the card of each team that is level. |
-| **Final result** | The podium's heroes play the award ceremony. |
+| **A tie for first place** | A hero stands on the card of each team that is level. With many level teams the cards are drawn smaller, so the heading, every card and the hint fit the screen. |
+| **Tiebreak!** and the answer of a tiebreak question | The level teams' heroes stand on a gold "1" and march to a line. On the answer, a small hero stands in each team's row and reacts to the result. |
+| **Final result** | The podium's heroes play the award ceremony. Teams level on points stand together on one step. |
 
 ### Leaderboard after a round
 
@@ -67,17 +69,24 @@ What plays depends on the round:
 - When teams gained points but the order is the same, every hero on the stage claps, B2 sourly, and the gold points pop up.
 - After a round in which no team scored, the heroes stand in their places.
 - When nobody has points yet, the first five teams stand in a row and wave in turn.
-- A caption under the stage says what is happening, for example "Standings: 1. Big Quizzard · 2. Resident · 3. Quizzard". A screen reader hears the standings once, for example "After Music: 1. Big Quizzard, 2. Resident, 3. Quizzard".
+- Every hero on the stage shows its team's points under its name tag, on a block and on the ground alike. Points are written as in the list, for example "2.5 points" in English and "2,5 точки" in Bulgarian. On a phone, where the name tags are too small to read, the hero shows the number only, and the marks on the ground show no place number, so the two numbers cannot be mixed up; the list shows every place.
+- Teams that are level on points share a place, as in the list, and their heroes stand side by side on that place's block, or on its mark on the ground from place 4 on. With places 1, 1 and 3, block 1 holds two heroes and there is no block 2. When teams draw level during a round, the scene first plays the changes of order, and then the level heroes hop together onto their shared block. Level teams never push each other. When more than three teams share the podium's places, the caption names three and counts the others, for example "Standings: 1. Quizzard · 1. B1 · 1. Resident · +3 more".
+- A caption under the stage says what is happening, for example "Standings: 1. Farty · 2. Resident · 3. Quizzard". A screen reader hears the standings once, for example "After Music: 1. Farty, 2. Resident, 3. Quizzard".
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/play-a-quiz/board-dark.png">
-  <img src="images/play-a-quiz/board-light.png" alt="The Leaderboard after a round: four heroes on a podium with gold points over two of them, beside the list of teams with their points." width="640">
+  <img src="images/play-a-quiz/board-light.png" alt="The Leaderboard after a round: three heroes on the podium, one on the ground, each with its points under its name, beside the list of teams." width="640">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/heroes/shared-dark.png">
+  <img src="images/heroes/shared-light.png" alt="The Leaderboard with two teams level on first place: their heroes stand side by side on block 1, and there is no block 2." width="640">
 </picture>
 
 ### A tie for first place
 
 - When the screen opens, the heroes face each other, shake their fists, and then sulk.
-- When you give a team a tiebreak point with the plus button, its hero cheers for a moment.
+- When you add a point to a team with the plus button, its hero cheers for a moment.
 - When you select **Winner** on a team, its hero cheers on with the crown on its head, and the others sulk.
 
 <picture>
@@ -85,12 +94,26 @@ What plays depends on the round:
   <img src="images/heroes/tie-light.png" alt="A tie for first place: the wizard and a banana each stand at the top of their team's card, points and the Winner button." width="640">
 </picture>
 
+### The tiebreak
+
+The tiebreak plays after the last **Leaderboard** when two or more teams are level on first place and the quiz has tiebreak questions. See [Tiebreak questions](Tiebreak-questions).
+
+- **Tiebreak!** shows the heroes of the level teams squeezed together on a gold block "1", pushing each other. In about three seconds, one by one, they hop down and walk to a chalk line, and turn to face each other. With up to three level teams a caption says it, for example "Tiebreak! Quizzard, B1 and Resident step up to the line." Up to five heroes then stand and idle on the line; with more they stand still. With seven or more level teams, the line has two rows.
+- **The answer of a tiebreak question** has a small hero in each team's row. When you show the answer, the heroes of the teams that scored cheer and the heroes of the teams that missed sulk, each for a moment. A team that is out trudges off once. The hero of the team that wins the tiebreak keeps cheering with a crown over its head.
+- **The Final result** gives the cup to the winner of the shootout.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/heroes/shootout-dark.png">
+  <img src="images/heroes/shootout-light.png" alt="Tiebreak! with three level teams: the wizard, a banana and the alien stand on the line under a gold block 1, over a row of dots for each team." width="640">
+</picture>
+
 ### Final result
 
 - The winner jumps with the cup (Horny balances it on its horn) and confetti falls behind the texts.
 - Second place applauds and third place claps sourly. Teams from fourth place on stand in the list with small heroes that clap. When there are more than three teams, the last one sulks.
-- A caption says it in words, for example "Award ceremony! Big Quizzard win the cup, Resident applaud, Quizzard clap sourly and B1 sulk."
-- When first place is shared and no winner was picked, all the heroes of first place jump together and the cup stands between them. The caption reads, for example, "Quizzard and B1 share the win".
+- A caption says it in words, for example "Award ceremony! Farty win the cup, Resident applaud, Quizzard clap sourly and B1 sulk."
+- Teams that are level on points stand side by side on one step of the podium. Their names stay on one line: a long name is drawn smaller, and only a name too long even then ends in "…". The heroes of a shared first place are never smaller than the hero of a second or third place. Every team ranked first, second or third stands on the podium, also when more than three teams share those places.
+- When first place is shared and no winner was picked, all the heroes of first place jump together and the cup stands on their block. The caption reads, for example, "Quizzard and B1 share the win".
 - A game where nobody scored has no ceremony.
 
 ## Behaviour
@@ -101,11 +124,12 @@ What plays depends on the round:
 - **Reduced motion:** when your device asks for reduced motion, a scene shows its end at once with a short fade, and no confetti falls. The heroes stand still.
 - **Offline:** the heroes are part of Quizzard and of an exported quiz file. They need no internet.
 - **Not loaded:** if the heroes cannot be loaded, the screens are shown without them, and the switch **Heroes on stage** says "Heroes did not load. Reload the page when online."
-- **Where they never are:** the title, the rules, the questions, the answers, the Golden pyramid, the Safe, the black screen, the menu and the Quiz creator's own screens (the editor and the preview).
+- **Where they never are:** the title, the rules, the questions (also the tiebreak questions), the answers of the rounds, the Golden pyramid, the Safe, the black screen, the menu and the Quiz creator's own screens (the editor and the preview).
 
 ## Related
 
 - [Play a quiz](Play-a-quiz)
+- [Tiebreak questions](Tiebreak-questions): the rules of the shootout
 - [Settings](Settings): the switches of the player's menu
 - [Limits](Limits): teams and heroes
 - [Quizzard user documentation](Home)

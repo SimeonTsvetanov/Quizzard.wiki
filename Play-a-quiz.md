@@ -2,7 +2,7 @@
 
 # Play a quiz
 
-This guide shows you how to run a quiz you made with **Quiz creator**: in Quizzard itself, with a hero for each team, on a TV or projector from one exported file, and with a second window for the audience. To make the quiz first, see [Make a quiz](Make-a-quiz).
+This guide shows you how to run a quiz you made with **Quiz creator**: in Quizzard itself, with a hero for each team, with tiebreak questions when teams finish level, on a TV or projector from one exported file, and with a second window for the audience. To make the quiz first, see [Make a quiz](Make-a-quiz).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/play-a-quiz/stage-dark.png">
@@ -13,13 +13,13 @@ This guide shows you how to run a quiz you made with **Quiz creator**: in Quizza
 
 1. Open the quiz and select **Play**. To start in the middle, select the three dots (**More**) on a round or a question and then **Play from this round** or **Play from here**.
 2. On the title screen, select **Start**.
-3. On **Teams**, enter each team's name, or keep the name of its hero (a long name such as "Big Quizzard" may be shortened in the field; see [Long names](Heroes#long-names)). **Add team** adds a team; a game takes 2 to 12 teams and starts with 4 teams. To change a team's hero, see [Choose a hero](#choose-a-hero).
-4. Select **Next** to go on. Each round shows its rules, its questions with their timer, the **Answers** one by one, the **Scores** and the **Leaderboard**. The game ends with the **Final result**.
+3. On **Teams**, enter each team's name, or keep the name of its hero (a long name such as "Resident (12)" is drawn smaller so that it fits; see [Long names](Heroes#long-names)). **Add team** adds a team; a game takes 2 to 12 teams and starts with 4 teams. To change a team's hero, see [Choose a hero](#choose-a-hero).
+4. Select **Next** to go on. Each round shows its rules, its questions with their timer, the **Answers** one by one, the **Scores** and the **Leaderboard**. The game ends with the **Final result**, after a tiebreak when first place is shared.
 5. To leave, select the cross (**Back to the quiz**). The game is saved, and **Play** continues where you left it.
 
 When you open a game you left, a message says "Continuing your last game". To play from the beginning, select **Start again** on that message: it clears the points and goes back to the first screen.
 
-If first place is shared at the end, **A tie for first place** shows the teams that are level. Play a tiebreak question, then select **Winner** on one team or give it a point with the plus button.
+If first place is shared at the end and the quiz has tiebreak questions, they are played first; see [Play a tiebreak](#play-a-tiebreak). Without them, or after you skip them or use them up, **A tie for first place** shows the teams that are level. Select **Winner** on one team or give it a point with the plus button.
 
 ## What the stage shows
 
@@ -53,9 +53,9 @@ A clip that is longer than the time of its question plays from its start and sto
 
 After the answers of a round, the **Scores** screen lists all of them in short, for example "1 — A: Caterpillar", "2 — True", "3 — A cow". If the round shows all its answers at once (**Show the answers one by one** off), this screen is the only place they appear, and its title reads **Answers and scores**. On a computer or TV the list stands beside the points of each team; a long list is drawn smaller, so its last answers still show. On a phone the list comes first, and **Next** brings the points.
 
-Enter each team's points with the field or the plus and minus buttons. On a computer or TV the teams stand in one column up to six teams, and in two columns from seven teams on. With many teams the rows get lower and the buttons smaller, and a long name is shortened with three dots (for example "Big Quizzard (2)"; see [Long names](Heroes#long-names)). Next to them, **Points in this round** shows what each question gives. To correct a round later, select **Scores** in the control bar or press S: a table shows every team's points per round, and you can change any number.
+Enter each team's points with the field or the plus and minus buttons. On a computer or TV the teams stand in one column up to six teams, and in two columns from seven teams on. With many teams the rows get lower and the buttons smaller, and a long name such as "Resident (12)" is drawn smaller so that it shows in full (see [Long names](Heroes#long-names)). Next to them, **Points in this round** shows what each question gives. To correct a round later, select **Scores** in the control bar or press S: a table shows every team's points per round, and you can change any number.
 
-To start a break from the score screen, select **5 min**, **10 min** or **15 min** next to **Break**. During a break the stage shows the countdown, the standings so far and the answers of the round that ended. If the quiz has music, the break plays its songs one after the other from the first; pausing the break rests the music, and it stops when the break ends.
+To start a break from the score screen, select **5 min**, **10 min** or **15 min** next to **Break**. During a break the stage shows the countdown, the standings so far (in one list, also with many teams) and the answers of the round that ended. If the quiz has music, the break plays its songs one after the other from the first; pausing the break rests the music, and it stops when the break ends.
 
 ## Play the special rounds
 
@@ -77,20 +77,50 @@ To start a break from the score screen, select **5 min**, **10 min** or **15 min
 
 Each special round opens with a short animated explanation of how it scores.
 
+## Play a tiebreak
+
+If two or more teams are level on first place after the last round and the quiz has tiebreak questions, the stage plays them before the **Final result**. Only the teams that are level take part. To add the questions, see [Add tiebreak questions](Make-a-quiz#add-tiebreak-questions). The rules, how a question is decided and how a number is read are in [Tiebreak questions](Tiebreak-questions).
+
+1. On the last **Leaderboard**, select **Next**. **Tiebreak!** shows how many teams are level, the rules and a row of dots for each team. With heroes on, their heroes march to a line.
+2. Select **Next**. **Tiebreak · Question 1** shows the first question with its timer. It shows no points.
+3. When the time is up, or when you want the answers, select **Next**. The answer screen has a row for each team that was level. A team that is already out stays in its row, dimmed.
+4. For a **Number** question, enter each team's number in its field. **read as …** under the field shows how Quizzard read it. If a team has no number, select **No answer**. The room sees the numbers as you enter them. Then select **Show answer**. The answer and its explanation appear, each number shows how far off it was, for example "2 off", and the teams that scored get a tick.
+5. For a question of another kind, select **Show answer** first, then mark each team: the tick (for example "Quizzard got it right") for a team that is right and the cross ("Quizzard missed") for a team that is wrong. The teams that scored get a tick.
+6. A line says who is out or who wins.
+7. Select **Next**. If one team won, the **Final result** follows with that team first. If the teams are still level, the next question follows.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/play-a-quiz/shootout-dark.png">
+  <img src="images/play-a-quiz/shootout-light.png" alt="The answer screen of the first tiebreak question with three teams: each team's number, how far off it was, and the team that missed marked out." width="640">
+</picture>
+
+The following rules apply while you play:
+
+- The closest number wins a question. If two teams are equally close, both score. A team scores only if it has a number or a mark; the result shows once every team that is still in has one.
+- The first team to win a question alone wins the quiz.
+- With three teams or more, a team that misses while others score is out. It stays out and its row reads **Out**.
+- The host panel has the same fields, so you can enter the numbers there while the room watches the stage. Once the question counts, the hint under the rows goes away.
+- With **Questions run by themselves** on, each question starts its timer and moves to the answer screen when time is up. **Tiebreak!** waits for you.
+- To leave the shootout, select **Skip to the tie screen** on **Tiebreak!** or on a question or its answer. **A tie for first place** opens, and **Undo** on the message "Tiebreak questions skipped" takes the skip back for a few seconds. On the tie screen, **Play the tiebreak questions** goes back to the shootout with its marks.
+- If the questions are used up and teams are still level, **A tie for first place** opens for the teams that are still in. Select **Winner** on one team or give it a point.
+- If you go **Back** and change a mark or a score, the shootout follows: a tie that is gone passes the tiebreak over, and a decided shootout opens again.
+- The game is saved with its marks, so a reload continues on the same screen. **Start the game again** clears them.
+- Only a shared first place starts a tiebreak. A shared second or third place does not.
+
 ## Play with heroes
 
-Every team has a hero. Each game draws one for each team at random, and the team bears its hero's name, for example "Resident". The heroes act out the game: they appear beside the team names, take their places on the podium after each round, face each other in a tie and play the award ceremony at the end. The seven heroes and the rules of the draw are in [Heroes](Heroes).
+Every team has a hero. Each game draws one for each team at random, and the team bears its hero's name, for example "Resident". The heroes act out the game: they appear beside the team names, take their places on the podium after each round, face each other in a tie and play the award ceremony at the end. The eight heroes and the rules of the draw are in [Heroes](Heroes).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/play-a-quiz/teams-dark.png">
-  <img src="images/play-a-quiz/teams-light.png" alt="The Teams screen with four teams: Quizzard, B1, Resident and Horny, each with its hero and number, and the Add team button." width="640">
+  <img src="images/play-a-quiz/teams-light.png" alt="The Teams screen with four teams: Quizzard, B1, Resident and Stichy, each with its hero and number, and the Add team button." width="640">
 </picture>
 
 ### Choose a hero
 
 To give a team another hero, follow these steps:
 
-1. On **Teams**, select the hero of the team. The **Choose a hero** window opens with the seven heroes, and the team's own is marked "chosen".
+1. On **Teams**, select the hero of the team. The **Choose a hero** window opens with the eight heroes, and the team's own is marked "chosen".
 2. Select the hero you want. With a keyboard, use the arrow keys to move between the heroes, and Enter or Space to choose.
 3. Optional: to close the window without a change, select the cross or press Esc.
 
@@ -98,7 +128,7 @@ The window closes and the team has the hero you chose. If you never typed the te
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/play-a-quiz/picker-dark.png">
-  <img src="images/play-a-quiz/picker-light.png" alt="The Choose a hero window with the seven heroes and their names; Quizzard is marked chosen." width="480">
+  <img src="images/play-a-quiz/picker-light.png" alt="The Choose a hero window with the eight heroes and their names; Quizzard is marked chosen." width="480">
 </picture>
 
 ### Watch the heroes
@@ -106,13 +136,14 @@ The window closes and the team has the hero you chose. If you never typed the te
 The heroes play a scene each time you reach its screen. **Next** ends the scene at once and moves on.
 
 - **After a round**, the **Leaderboard** shows a podium of heroes beside the list. When the order changes, the heroes push or use magic on each other to take their places. A gold "+3" pops up over each hero that gained points. A line under the podium says what happens.
-- **A tie for first place** shows the heroes of the level teams on their cards. They shake their fists at each other. A tiebreak point makes that team's hero cheer. **Winner** makes its hero cheer on with a crown, and the others sulk.
+- **A tie for first place** shows the heroes of the level teams on their cards. They shake their fists at each other. A point added on the tie screen makes that team's hero cheer. **Winner** makes its hero cheer on with a crown, and the others sulk.
+- **Tiebreak!** shows the heroes of the level teams squeezed together on a gold "1", pushing each other. One by one they hop down and walk to a chalk line. On the answer screen of a question, a small hero stands in each team's row: it cheers when its team scored, sulks when it missed and trudges off when it is out. The winner wears a crown.
 - **Final result** plays the award ceremony: the winner jumps with the cup while confetti falls, second place applauds, third place claps sourly and, with more than three teams, the last place sulks.
 - **Points entry, the Leaderboard's list, Scores and the break** show a small head beside each team's name. In points entry the head hops when the points go up.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/play-a-quiz/board-dark.png">
-  <img src="images/play-a-quiz/board-light.png" alt="The Leaderboard after a round: four heroes on a podium with gold points over two of them, beside the list of teams with their points." width="640">
+  <img src="images/play-a-quiz/board-light.png" alt="The Leaderboard after a round: three heroes on the podium, one on the ground, each with its points under its name, beside the list of teams." width="640">
 </picture>
 
 <picture>
@@ -192,7 +223,7 @@ Your own window becomes the **Host panel**. It has the following cards:
 - **Break**: **5 min**, **10 min** or **15 min** at any time. While a break runs, the card shows its time, **Pause the break** or **Resume the break**, and **End the break**. A paused break says "Paused" on the big screen.
 - The clip's play and pause, **From the start**, and **Enlarge** for the picture or video in the audience window.
 - **Answer**: the right answer and your host note, before anything is revealed.
-- The team names and the score entry of the screen on show.
+- The team names and the score entry of the screen on show. On **Tiebreak!** and on a tiebreak question, **Skip to the tie screen**; on its answer, also the team's number fields or tick and cross buttons; on the tie screen after a skip, **Play the tiebreak questions**.
 - **Scores**: every team's points per round, which you can correct right there.
 
 The control bar under the panel is the same as under the stage.
@@ -200,6 +231,7 @@ The control bar under the panel is the same as under the stage.
 ## Related
 
 - [Make a quiz](Make-a-quiz)
-- [Heroes](Heroes): the seven heroes and what they do on each screen
+- [Tiebreak questions](Tiebreak-questions): when they are played, how a question is decided and how a number is read
+- [Heroes](Heroes): the eight heroes and what they do on each screen
 - [Limits](Limits): teams, points and file sizes
 - [Quizzard user documentation](Home)

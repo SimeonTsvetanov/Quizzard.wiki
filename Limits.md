@@ -83,21 +83,25 @@ Other rules:
 | Pictures, audio and video of one quiz | 250 MB together, files with the answer included. A file with the answer has the limits of its kind. |
 | Teams in a game | 2 to 12; a game starts with 4 |
 | Characters in a team name | 40 |
-| Heroes | 7; every team has one, and teams can share a hero |
+| Heroes | 8, in 6 families; every team has one, and teams can share a hero |
 | Team colours | 12, one for each team of a game |
-| Places on the hero stage | 5; the list beside it shows every team |
+| Places on the hero stage | 5, and more when the team on place 5 shares a place of the podium: every team level with it stands on that block; the list beside it shows every team |
 | Points of a team in one round | 0 to 999; a Golden pyramid 0 to 10, a Safe 0 to 5 digits plus the bonus, a round without answers up to its prize or most points |
 | Golden pyramid | 4 questions; question n asks for n answers; up to 60 accepted answers each; 10 points; 60 seconds per question to start with. While playing, the four questions share one screen and one timer of their times added up. |
 | Safe | 5 questions with one digit 0–9 each; bonus 0 to 20 (3 to start with); 45 seconds per question to start with |
 | Make the quizmaster laugh | 1 screen, no question to write; 0.5 to 10 minutes in steps of half a minute (5 to start with); optional text of up to 500 characters; first-place prize 0 to 20 (3 to start with), second-place prize 0 to 20 (1 to start with) |
 | Free game | 1 screen; 3 minutes to start with; most points for a team 0 to 20 (3 to start with) |
 | Break | 5, 10 or 15 minutes |
+| Tiebreak questions | 1 tiebreak after the last round, not counted among the 20 rounds; 1 to 50 questions (3 when added by hand, 5 from an AI assistant); no points; time as for a question |
+| **Number** answer | Up to 1,000,000,000,000 either way, up to 3 decimals; a unit of up to 20 characters |
+| Number typed by the host for a team | Up to 32 characters |
 
 Other rules:
 
 - Sizes are shown in MB of 1,024 × 1,024 bytes, the same unit as the limits.
 - An audio or video file over its limit, or in another format, opens the cut window where the browser can cut it. Otherwise a file of another kind, a file over its limit, or a clip your browser can't play is refused with a message that names the file and the limit. Nothing is saved then.
 - At a limit, the button that adds more is replaced by the reason, for example "20 rounds at most — this quiz is full."
+- A tiebreak always stays after the last round. Its last question cannot be deleted: a line says to keep one or remove the tiebreak. See [Tiebreak questions](Tiebreak-questions).
 - A Golden pyramid, a Safe and a **Free game** keep their number of questions: instead of **Add question** a line says why. A **Make the quizmaster laugh** round has no questions at all: it shows **What the teams see** in their place.
 - On the stage a Golden pyramid answer shows its first 12 accepted answers and "+N more"; the host panel and **Print answers** show all of them.
 - An export over 100 MB asks first: large files may not open on a phone.
@@ -105,7 +109,7 @@ Other rules:
 - A slide never cuts a question, an answer, an option or an explanation: long texts are drawn smaller until all of them fit. A word of the answer is not broken over two lines either: the answer is drawn smaller until the word is whole.
 - On a slide a time of whole or half minutes, from one minute up, reads as minutes ("1 min", "1.5 min", "5 min"); other times read as seconds.
 - The search field in **Your quizzes** shows from 6 quizzes.
-- From the eighth team on, heroes repeat, the least used first, each team in a colour of its own. A team's name that is its hero's name gets a number when another team has it: "B1", "B1 (2)". See [Heroes](Heroes).
+- From the ninth team on, heroes repeat, the least used first, each team in a colour of its own. A team's name that is its hero's name gets a number when another team has it: "B1", "B1 (2)". See [Heroes](Heroes).
 - On a wide stage, the points entry after a round shows the teams in one column up to 6 teams and in two columns from 7 teams on. A long title or a long list of answers makes the rows lower, never a new column. On an upright screen the teams are in one column that scrolls.
 
 ## Make a quiz with AI
@@ -126,6 +130,7 @@ The form of **Make a quiz with AI**, **Write rounds with AI** and **Write questi
 | **Points per question** | 1, 2, 3 or 5 | 1 |
 | **Kinds of answer** | **Open answer**, **Multiple choice**, **True / false**; at least one | All three |
 | **Special rounds** | **Golden pyramid**, **Safe**, **Make the quizmaster laugh**, **Free game** | None |
+| Tiebreak questions | Exactly 5, always asked for a whole quiz; no tick | — |
 | **Pictures from free sources** | Ticked or not | Ticked |
 | **Anything else? (optional)** | Up to 300 characters | Empty |
 | The assistant's answer | Up to 1,000,000 characters | — |
@@ -133,6 +138,7 @@ The form of **Make a quiz with AI**, **Write rounds with AI** and **Write questi
 Other rules:
 
 - **Name of the quiz** and **Language of the questions** are only in **Make a quiz with AI**. Rounds and questions written for a quiz are in the language of that quiz.
+- **Make a quiz with AI** always asks for 5 tiebreak questions, each answered with one number. An answer with fewer is listed as a problem; **Make it as it is** tops the tiebreak up to 5 with empty questions. **Write rounds with AI** and **Write questions with AI** ask for none.
 - **Write questions with AI** has no rounds, time, points or special rounds: the assistant is told the round's own time and points.
 - The form keeps every other choice for the next time.
 - With no standard round and no special round, Quizzard says "Choose at least one round."
@@ -147,7 +153,7 @@ Other rules:
 | Pictures required, one standard round | About one in three of its questions (at least 1) |
 | Pictures required, **Write questions with AI** | About one in four of the questions asked for (at least 1) |
 | Pictures per question | One with the question and one with the answer |
-| Rounds that take pictures | Standard rounds and a Safe; in other rounds they are left out |
+| Rounds that take pictures | Standard rounds and a Safe; in other rounds, and in the tiebreak, they are left out |
 | Ways to name a picture | A Wikipedia article (English, or Bulgarian by its address or `"wiki": "bg"`), an article's flag, logo, coat of arms or location map, a country's ISO 3166 code, an artwork of the Art Institute of Chicago, an exact Wikimedia Commons file |
 | Size downloaded | Wikimedia Commons: about 1,600 px on the long side; FlagCDN: 1,280 px wide; Art Institute of Chicago: 843 px wide |
 | Credit line (author and licence) | Up to 140 characters, shown in the question's editor, not on the slide |
@@ -177,4 +183,5 @@ A file over a limit is refused before Quizzard writes anything. A real export is
 - [Make a quiz](Make-a-quiz)
 - [Pictures for a quiz made with AI](Pictures-for-a-quiz-made-with-AI)
 - [Heroes](Heroes)
+- [Tiebreak questions](Tiebreak-questions)
 - [Quizzard user documentation](Home)

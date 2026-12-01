@@ -16,6 +16,7 @@
 - [Settings](Settings)
 - [Limits](Limits)
 - [Heroes](Heroes)
+- [Tiebreak questions](Tiebreak-questions)
 - [Pictures for a quiz made with AI](Pictures-for-a-quiz-made-with-AI)
 
 **About**
