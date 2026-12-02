@@ -66,7 +66,7 @@ To start a break from the score screen, select **5 min**, **10 min** or **15 min
   <img src="images/play-a-quiz/pyramid-light.png" alt="The Golden pyramid's screen: the pyramid of gold blocks beside four questions, each with how many answers to write, and one timer." width="640">
 </picture>
 
-- **Safe:** a vault door. After **Answers**, one press of **Next** dials the whole code: each digit's slide turns the dial, clicks the digit into its window and gives way to the next by itself, and after the fifth the door opens. The digits found so far stay beside the vault, and the timer button pauses the sequence. With **Show the answers one by one** off, one slide shows the whole code. At score entry you enter each team's right digits (0 to 5); all five add the bonus, shown as "5 + 3 bonus".
+- **Safe:** a vault door. After **Answers**, one press of **Next** dials the whole code: each digit's slide turns the dial, clicks the digit into its window and gives way to the next by itself, and after the fifth the door opens. The digits found so far stay beside the vault, and the timer button pauses the sequence. With **Show the answers one by one** off, one slide shows the whole code. At score entry you enter each team's right digits (0 to 5); all five add the bonus, shown as "5 + 3 bonus" under the team's total (on a small or crowded screen, where it would be too small to read, only the points guide names the bonus).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/play-a-quiz/safe-dark.png">
@@ -150,7 +150,7 @@ The window closes and the team has the hero you chose. If you never typed the te
 The heroes play a scene each time you reach its screen. **Next** ends the scene at once and moves on.
 
 - **After a round**, the **Leaderboard** shows a podium of heroes beside the list. When the order changes, the heroes push or use magic on each other to take their places. A gold "+3" pops up over each hero that gained points. A line under the podium says what happens.
-- **A tie for first place** shows the heroes of the level teams on their cards. They shake their fists at each other. A point added on the tie screen makes that team's hero cheer. **Winner** makes its hero cheer on with a crown, and the others sulk.
+- **A tie for first place** shows the heroes of the level teams on their cards (in their rows, with seven level teams or more). They shake their fists at each other. A point added on the tie screen makes that team's hero cheer. **Winner** makes its hero cheer on with a crown, and the others sulk.
 - **Tiebreak!** shows the heroes of the level teams squeezed together on a gold "1", pushing each other. One by one they hop down and walk to a chalk line. On the answer screen of a question, a small hero stands in each team's row: it cheers when its team scored, sulks when it missed and trudges off when it is out. The winner wears a crown.
 - **Final result** plays the award ceremony: the winner jumps with the cup while confetti falls, second place applauds, third place claps sourly and, with more than three teams, the last place sulks.
 - **Points entry, the Leaderboard's list, Scores and the break** show a small head beside each team's name. In points entry the head hops when the points go up.
