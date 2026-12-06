@@ -6,7 +6,7 @@ Quizzard is a free toolkit for pub quizzes and game nights. It has four tools: *
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/home-dark.png">
-  <img src="images/home-light.png" alt="Quizzard home screen with Quizzes as a large card at the top and smaller cards for Teams, Scores and Answer sheet in one row under it." width="390">
+  <img src="images/home-light.png" alt="Quizzard home screen: Quizzes as a large card, Teams, Scores and Answer sheet in a row under it, and the line Free · No account · Works offline." width="390">
 </picture>
 
 ## How-to guides
@@ -17,7 +17,7 @@ The following guides each cover one task:
 - [Keep score](Keep-score) — add players, change scores, read the leaderboard and share it as text.
 - [Use the answer sheet](Use-the-answer-sheet) — write your team's answers, mark them and count the points round by round.
 - [Make a quiz](Make-a-quiz) — let your AI assistant write it, or name it, add rounds of five kinds and questions with pictures, audio and video, add tiebreak questions, cut a clip, save and print it.
-- [Play a quiz](Play-a-quiz) — run it in Quizzard, with heroes if you switch them on, settle a tie with a shootout, play on a TV from one file, or use a host panel with a window for the audience.
+- [Play a quiz](Play-a-quiz) — try a sample quiz, run yours in Quizzard, with heroes if you switch them on, settle a tie with a shootout, play on a TV from one file, or use a host panel with a window for the audience.
 - [Install the app](Install-the-app) — open Quizzard like an app, with shortcuts to the tools, without internet, and as a place to share an assistant's answer to on Android.
 - [Back up and move your data](Back-up-and-move-your-data) — save everything to one file, load it on another device or delete it.
 - [Change the language and theme](Change-the-language-and-theme) — switch between English and Български, and between light and dark.
