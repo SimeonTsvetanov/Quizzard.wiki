@@ -75,7 +75,7 @@ A tiebreak question can have any kind of answer. For **Open answer**, **Multiple
 |---|---|---|
 | **The right number** | The number the answer is. | Up to 1,000,000,000,000 either way, with up to 3 decimals. A fourth decimal is rounded when you leave the field. |
 | **Unit (optional)** | A word shown after the number, such as "m". | Up to 20 characters. |
-| **Read as …** | How Quizzard understood what you typed. | — |
+| **Read as …** | How Quizmage understood what you typed. | — |
 
 A question with a **Number** answer is not finished until it has its number. In a standard round the number is shown with the answer and gives no points by itself; you enter the points as for any other answer.
 
@@ -114,4 +114,4 @@ The full list of limits is in [Limits](Limits).
 - [Play a quiz](Play-a-quiz)
 - [Heroes](Heroes#the-tiebreak): what the heroes do in the shootout
 - [Limits](Limits)
-- [Quizzard user documentation](Home)
+- [Quizmage user documentation](Home)
