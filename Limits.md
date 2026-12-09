@@ -67,7 +67,7 @@ Other rules:
 | Characters in a quiz name | 80 |
 | Characters in a round name | 60 |
 | Characters in a question | 500 |
-| Characters in an open answer | 300 |
+| Characters in an open answer | 300; also the longest answer you can type when you play alone |
 | Characters in an option | 120 |
 | Characters in an explanation | 700 |
 | Characters in a host note | 500 |
@@ -82,7 +82,7 @@ Other rules:
 | Music under a question | One MP3 or M4A, up to 15 MB; not for audio and video questions. Questions can share a song. |
 | Quizmage's music | 60 songs of up to 90 seconds, AAC 48 kbps mono, about 0.54 MB each (32.5 MB together). Only the songs a quiz needs are downloaded; each is cut to its question's time (at least 30 seconds). |
 | Pictures, audio and video of one quiz | 250 MB together, files with the answer included. A file with the answer has the limits of its kind. |
-| Teams in a game | 2 to 12; a game starts with 4 |
+| Teams in a game | 1 to 12; a game starts with 4; one team plays alone |
 | Characters in a team name | 40 |
 | Heroes | 8, in 6 families; a team has one when the heroes are on (off to start with), and teams can share a hero |
 | Team colours | 12, one for each team of a game |
@@ -111,6 +111,7 @@ Other rules:
 - On a slide a time of whole or half minutes, from one minute up, reads as minutes ("1 min", "1.5 min", "5 min"); other times read as seconds.
 - The search field in **Your quizzes** shows from 6 quizzes.
 - With the heroes on, from the ninth team on, heroes repeat, the least used first, each team in a colour of its own. A team's name that is its hero's name gets a number when another team has it: "B1", "B1 (2)". See [Heroes](Heroes).
+- A game with one team (see [Play a quiz alone](Play-a-quiz-alone)) takes a typed answer of up to 300 characters and one digit, 0 to 9, for each question of a Safe. The points of a round are the sum of the points of the right answers, plus the Safe's bonus when all five digits are right; they are counted at the end of the round. A Golden pyramid, a **Make the quizmaster laugh** round, a **Free game** round and a round with a question whose answer the slide can't take keep the points entry. The **Final result** reads "13 of 16 points": your points out of the most the played rounds can give.
 - On a wide stage, the points entry after a round shows the teams in one column up to 6 teams and in two columns from 7 teams on. A long title or a long list of answers makes the rows lower, never a new column. On an upright screen the teams are in one column that scrolls.
 
 ## Make a quiz with AI
@@ -184,6 +185,7 @@ A file over a limit is refused before Quizmage writes anything. A real export is
 - [Keep score](Keep-score)
 - [Use the answer sheet](Use-the-answer-sheet)
 - [Make a quiz](Make-a-quiz)
+- [Play a quiz alone](Play-a-quiz-alone)
 - [Pictures for a quiz made with AI](Pictures-for-a-quiz-made-with-AI)
 - [Heroes](Heroes)
 - [Tiebreak questions](Tiebreak-questions)
