@@ -2,7 +2,7 @@
 
 # Settings
 
-This page lists the home screen, the header, every option in **Settings**, every entry of the menu, the switches of the quiz player's menu and the footer. To open the menu, select the button with three lines at the right end of the header. To open **Settings**, go to **Menu** > **Settings**.
+This page lists the home screen, the header, every option in **Settings**, every entry of the menu, the switches of the quiz player's menu and the footer. To open the menu, select the button with three lines at the right end of the header; on a phone you can also swipe left on the home screen. To open **Settings**, go to **Menu** > **Settings**.
 
 ## Home screen
 
@@ -10,12 +10,14 @@ The home screen has one card for each tool. **Quizzes** is the large card at the
 
 Under the cards, in a browser (not in the installed app), **How it works** shows a quiz night in three steps, each with a picture of the app: **Make**, **Play** and **Score**. The frequently asked questions follow it.
 
-| Card | What it does | Address |
-|---|---|---|
-| **Quizzes** | Makes your own quiz, plays it on a big screen and exports it as one file. | `#/quiz` |
-| **Teams** | Splits names into 2 to 10 fair random teams. | `#/teams` |
-| **Scores** | Keeps score for up to 50 players, with a leaderboard. | `#/scores` |
-| **Answer sheet** | Records your team's answers and points round by round. | `#/sheet` |
+In a browser (not in the installed app), a line **Free tools for quiz night:** links to a page for each tool. On a phone it is under the name **Quizmage**; on a computer it is in the footer of the home screen. The following table lists the pages. Each exists in every language: the Bulgarian ones start with `/bg/` and the German ones with `/de/`, for example `https://quizmage.com/de/quiz-maker/`.
+
+| Card | What it does | Address | Page of the tool (English) |
+|---|---|---|---|
+| **Quizzes** | Makes your own quiz, plays it on a big screen and exports it as one file. | `#/quiz` | `/quiz-maker/` |
+| **Teams** | Splits names into 2 to 10 fair random teams. | `#/teams` | `/team-generator/` |
+| **Scores** | Keeps score for up to 50 players, with a leaderboard. | `#/scores` | `/score-keeper/` |
+| **Answer sheet** | Records your team's answers and points round by round. | `#/sheet` | `/answer-sheet/` |
 
 ## Header
 
@@ -50,6 +52,8 @@ The following options are in **Settings**, in the order of the window.
 
 ## Menu
 
+On a phone the menu slides in from the right edge. **Close** (✕) at its top right closes it and stays in view while you scroll the list. You can also tap beside the menu or press Esc. On the home screen a swipe opens and closes the menu: swipe left with one finger anywhere on the screen to open it, and swipe right to close it. A swipe does nothing inside a tool or while another window is open; use the buttons there. On a wider screen the menu opens under its button and closes when you click elsewhere or press Esc.
+
 The menu has four groups. The following table lists the entries in the order of the menu.
 
 | Group | Entry | What it does |
@@ -83,12 +87,14 @@ The rest of the player's menu is described in [Play a quiz](Play-a-quiz#the-menu
 
 ## Footer
 
-The footer at the end of the page has the following links. The page shown for an address that does not exist has **More free tools** too.
+In a browser on a window wider than 600 pixels, the footer at the end of the page has the following links. On a phone and in the installed app, the policy links are in the menu. The page shown for an address that does not exist has **More free tools** too.
 
 | Link | What it does |
 |---|---|
+| **Free tools for quiz night:** | Links to the page of each tool, in the language of the page. Shown on the home screen only. |
 | **Terms**, **Privacy**, **AI notice**, **Legal notice**, **Contact** | Open the policy and contact pages. |
 | **Support ☕** | Opens the author's support page. |
+| **English**, **Български**, **Deutsch (Beta)** | Open Quizmage in that language, at its own address. |
 | The version, for example `v0.25.0` | Opens **What's new**. |
 | **More free tools** | Opens a page with the author's free apps: Quizmage, TeamSync, GG Counter and PDF → PNG. |
 
