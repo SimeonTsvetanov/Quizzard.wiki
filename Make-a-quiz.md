@@ -15,12 +15,12 @@ A quiz is a deck of cards: its rounds are the stacks and its questions are the c
 
 1. On the home screen, select **Quizzes**. **Your quizzes** opens.
 2. Select **New quiz**. The quiz opens on the first question of its first round, **Round 1**, with the cursor in **Question**. It is called **New quiz** (**New quiz 2** when that name is taken).
-3. Enter the question, then its answer under **How it is answered**. The quiz can now be played: select **Done**, and **Play** is on the quiz's page.
+3. Enter the question, then its answer under **How it is answered**. The quiz can be played: select **Done**, and **Play** is on the quiz's page.
 4. Optional: on the quiz's page, change its name in **Quiz name**.
 
 The new quiz is kept from the first thing you type or choose in it. If you leave it before that — with Back, the home screen or by closing the page — it is not kept, so no empty quiz is left in **Your quizzes**.
 
-Until a question has its text and its answer, the quiz's page shows **Add a question with its answer to play.** in place of **Play**, **Preview** and **Export to play**. Select it to open the question that is not finished. The first time a quiz of yours can be played on this device, the quiz's page says **Your quiz is ready to play.** and a few stars fly out of **Play** for a moment; a tap or a key ends them, and with reduced motion only the line is shown.
+Until a question has its text and its answer, the quiz's page shows **Add a question with its answer to play — with teams or alone.** in place of **Play**, **Preview** and **Export to play**. Select it to open the question that is not finished. The first time a quiz of yours can be played on this device, the quiz's page says **Your quiz is ready to play.** and a few stars fly out of **Play** for a moment; a tap or a key ends them, and with reduced motion only the line is shown.
 
 To start from a ready-made quiz instead, select **Sample quizzes** (**Play a sample quiz** while you have none), pick one and select **Make my own copy**; see [Try a sample quiz](Play-a-quiz#try-a-sample-quiz).
 
@@ -36,13 +36,13 @@ The buttons on a quiz's card rename it, make a copy or delete it. A deleted quiz
 Your own assistant — ChatGPT, Gemini, Claude or another — can write the questions. Quizmage does not talk to it: you carry a text to the assistant and its answer back.
 
 1. In **Your quizzes**, select **Make a quiz with AI**.
-2. Under **What is the quiz about?**, type a topic or select one of the six topic ideas under **Topic** (a new set each time the window opens), and choose who plays: **Kids**, **Family**, **Friends** or **Quiz fans**.
+2. Under **What is the quiz about?**, type a topic or select one of the six topic ideas under **Topic** (a new set each time the window opens), and choose who plays: **Friends**, **Colleagues**, **Family, with children**, **Children, 8–12**, **Teenagers** or **Quiz fans**.
    <picture>
      <source media="(prefers-color-scheme: dark)" srcset="images/make-a-quiz/ai-dark.png">
-     <img src="images/make-a-quiz/ai-light.png" alt="Make a quiz with AI on a phone: the topic Rivers of Europe, six topic ideas, Family chosen, More options, closed, and Copy and open ChatGPT under it." width="390">
+     <img src="images/make-a-quiz/ai-light.png" alt="Make a quiz with AI on a phone: the topic Rivers of Europe, six topic ideas, who plays, More options, closed, and Copy and open ChatGPT under it." width="390">
    </picture>
 
-   Everything else is under **More options**, closed to start with. Closed, it says in one line what is chosen now, such as "3 rounds × 6 questions · Medium · English · ChatGPT". Open, it has your assistant, who plays with all six choices (also colleagues and teenagers), the difficulty, the name and the language of the quiz, the number of rounds and questions, the time and points, the kinds of answer, the special rounds, **Pictures from free sources** and **Anything else?**. The **ⓘ** beside a special round says what it is. **Language of the questions** starts as the language of the app, and **Pictures from free sources** is ticked to start with. Your choices are kept for the next time, except the name and the language of the quiz.
+   Everything else is under **More options**, closed to start with. Closed, it says in one line what is chosen, such as "3 rounds × 6 questions · Medium · English · ChatGPT". Open, it has your assistant, who plays with all six choices (also colleagues and teenagers), the difficulty, the name and the language of the quiz, the number of rounds and questions, the time and points, the kinds of answer, the special rounds, **Pictures from free sources** and **Anything else?**. The **ⓘ** beside a special round says what it is. **Language of the questions** starts as the language of the app, and **Pictures from free sources** is ticked to start with. Your choices are kept for the next time, except the name and the language of the quiz.
 3. Select **Copy and open ChatGPT**, or the assistant you chose under **More options** (Gemini, Claude; **Copy the instructions** for another assistant). ChatGPT opens in another tab with the instructions already typed in: send them. Gemini and Claude open in another tab too: start a chat, paste the instructions and send them. The instructions are always copied as well, in case the assistant's box stays empty. On a phone, **Share to an app** under **More options** sends them straight to the assistant's app.
 4. Copy the assistant's answer with its Copy button, under the answer or on its block of code. Come back to Quizmage and select **Paste**: the quiz is made at once.
 
@@ -55,6 +55,8 @@ Instructions for another assistant that are longer than about 10,000 characters 
 The quiz opens, ready to edit and play. The assistant writes text questions (open answer, multiple choice, true / false) and the rounds Golden pyramid, Safe, Make the quizmaster laugh and Free game. It asks for 5 tiebreak questions too, each answered with one number; see [Add tiebreak questions](#add-tiebreak-questions).
 
 The quiz is in the language you chose in the form, even if the assistant's answer names another. This holds once you copied, shared or opened the instructions in that window, and also for the answer you share back to Quizmage from the assistant's app. An answer pasted into a window that gave out no instructions keeps its own language.
+
+Small things are put right while the answer is read, for example a time over 600 seconds or a tiebreak question without a number. A line over the quiz says what was changed, such as *1 time set within 5 to 600 seconds*, until you close it. An answer that holds no rounds or questions at all is said as such, not taken as an empty quiz.
 
 If something in the answer does not fit, Quizmage lists what must be fixed, in the language of the app. Select **Copy for the assistant**, paste the list into the chat, and paste the corrected answer back: **Paste** puts it in place of the old one.
 
@@ -107,7 +109,7 @@ A new quiz starts with **Round 1**. To add another round:
 
 1. Select **Add round**. The **Add a round** window opens.
 2. Select the kind of round: **Standard**, **Golden pyramid**, **Safe**, **Make the quizmaster laugh** or **Free game**. A standard round opens with its name selected; any other kind opens on its questions, and **Make the quizmaster laugh** on its one screen.
-3. Enter the name of the round, for example "History".
+3. Enter the name of the round, for example "History". A round you leave without a name is called by its place, such as **Round 2**, and the empty field shows that name.
 4. Optional: open **Round settings** to set **Time per question** and **Points per question**, whether to **Show the answers one by one** (off: all answers at once with the score entry) and whether **Questions follow by themselves** (off: you move on with **Next**), what **New questions are** and what **New questions are answered with**, and the **Rules shown before the round (optional)**.
 
 If some questions of the round have their own time or points, **Apply time and points to all questions** in **Round settings** gives all of them the round's values. It says how many questions change first, and **Undo** brings their own values back.
@@ -145,7 +147,7 @@ A special round always has its number of questions: there is no **Add question**
 3. In **Question**, enter what the teams see, for example "Draw the quizmaster". Until it has a text, the screen is **Not finished**.
 4. Optional: under **Kind of question**, select **Picture**, **Audio** or **Video** and add a file that helps with the task.
 5. Select **Done**.
-6. Optional: in **Round settings**, change **Time per question** and the points.
+6. Optional: in **Round settings**, change **Time** (in minutes, as for **Make the quizmaster laugh**; **−** and **+** change it by half a minute) and the points.
 
 The two rounds differ in their points:
 
@@ -195,20 +197,20 @@ To take them out, select **Remove tiebreak questions** (the bin) on the card. A 
 1. In the round, select **Add question**. The editor opens.
 2. Under **Kind of question**, select **Text**, **Picture**, **Audio** or **Video**.
 3. Enter the question in **Question**.
-4. For a picture, audio or video question, select **Choose a picture**, **Choose an audio file** or **Choose a video**. On a computer you can also drop a file on the area or paste one. If an audio or video file is too big or in another format, the cut window opens; see [Cut and shrink a clip](#cut-and-shrink-a-clip).
+4. For a picture, audio or video question, select **Choose a picture**, **Choose an audio file** or **Choose a video**. On a computer you can also drop a file on the area or paste one. If an audio or video file is too big, or in a format a quiz doesn't take, the cut window opens and says which; see [Cut and shrink a clip](#cut-and-shrink-a-clip).
 5. Under **How it is answered**, select **Open answer**, **Multiple choice**, **True / false** or **Number**, and enter the answer. For **Multiple choice**, enter 2 to 8 options and tick every correct one in the **Correct** column. For **Number**, enter **The right number** and, if you like, a unit; see [Add tiebreak questions](#add-tiebreak-questions).
 6. Optional: change **Time** and **Points** for this question.
 7. Optional: enter an **Explanation shown with the answer (optional)**. It can be up to 700 characters, and the stage shows all of it with the answer.
 8. Optional: under **Picture, audio or video with the answer (optional)**, select **File for the answer** and choose a picture, an audio clip or a video. It is shown or played when the answer is revealed, in place of the question's own picture or clip. A clip that is too long or too big opens the cut window, as in a question.
 9. Optional: enter a **Host note (optional)**. The host note is for you alone: it shows in the editor and on the host panel, never on the stage.
-10. Select **Add another** to go straight to the next question, or **Done** to go back to the round.
+10. Select **Add another** to go straight to the next question, or **Done** to go back to the round. The two stay at the bottom of the screen while you scroll, also on a phone turned on its side. On a narrow screen a button whose words don't fit shows only its mark; its name stays the same for a screen reader.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/make-a-quiz/editor-dark.png">
   <img src="images/make-a-quiz/editor-light.png" alt="The editor of question 1 of 3: arrows to its neighbours, its round, the kinds Text, Picture, Audio and Video, and the question text." width="390">
 </picture>
 
-A question you add starts as the kind and answer type you used last in that round. The arrows next to the title go to the previous and the next question. **In round** moves the question to another round. At the end of the form, **Duplicate question** makes a copy and **Delete question** removes the question; **Undo** brings it back.
+A question you add starts as the kind and answer type you used last in that round. When that is not **Text** with an **Open answer**, a line under **Kind of question** says so, for example *Starts as Picture · Number, like the last question you changed in this round.* When you change the kind or the answer type, a line under it says what the questions you add to the round start as afterwards. The arrows next to the title go to the previous and the next question. **In round** moves the question to another round. At the end of the form, **Duplicate question** makes a copy and **Delete question** removes the question; **Undo** brings it back.
 
 With a keyboard, Ctrl + Enter (⌘ + Enter on a Mac) is **Add another**, Alt + ↑ and Alt + ↓ go to the previous and next question, and in **Multiple choice** the Enter key goes to the next option and adds one after the last.
 
@@ -216,7 +218,7 @@ A picture wider or taller than 1,920 pixels is scaled down when you add it, so a
 
 ## Cut and shrink a clip
 
-When an audio or video file is too big for a quiz, or in a format a quiz doesn't take (such as a phone's MOV or a WAV), the cut window opens when you pick it. For a file that already fits, select **Cut** next to **Replace** to open the same window.
+When an audio or video file is too big for a quiz, or in a format a quiz doesn't take (such as a phone's MOV or a WAV), the cut window opens when you pick it. Its first line says which: a file that is too big is made smaller; a file in another format is turned into M4A (sound) or MP4 (video), whole or in part. For a file that already fits, select **Cut** next to **Replace** to open the same window.
 
 1. Move the two handles on the bar to the start and the end of the part you want to keep. For a video the bar shows its frames; for a sound, its loudness.
 2. Optional: select **Play the chosen part** to check it.
@@ -234,17 +236,24 @@ A round's card and a question's card have the same row of buttons:
 
 | Button | What it does |
 |---|---|
-| Handle (six dots) | Drag the card to another place. With a keyboard, the arrow keys on the handle move the card one place. |
+| Handle (six dots) | Drag the card to another place. With a keyboard, the up and down arrow keys on the handle move the card one place. |
 | Arrow up, arrow down | Move the card one place. |
 | Two squares | Duplicate the card. |
 | Bin | Delete the card. A round with questions asks first. **Undo** brings a deleted card back. |
 | Three dots (**More**) | For a round: **Preview this round**, **Play from this round**, **Move to the top** and **Move to the bottom**. For a question: **Preview**, **Play from here**, **Move to the top**, **Move to the bottom** and **Move to round…**. |
 
-For a long round, select **List** over the questions. Each question is then one short row. **Cards** shows the small slides again. Quizmage remembers the choice on this device.
+With a keyboard, a card's row of buttons is one stop of the Tab key: the left and right arrow keys move along the row, Home and End go to its first and last button, and Tab goes on to the next card. On a computer, the first Tab after the quiz's title shows **Skip to the questions**; Enter takes you to the first question of the open round, past the list of rounds. Enter in the name of the quiz or of a round keeps you in the field.
+
+On a phone a round shows its questions as a **List**: one row per question with up to two lines of its text, and **Not finished** under the text. On a larger screen it shows **Cards**, the small slides. Select **List** or **Cards** over the questions to change it; Quizmage remembers the choice on this device.
+
+In a window 1280 pixels wide or more, Quizzes uses more of the width, up to 1,680 pixels: more cards fit in a row, and the live slide beside the editor is larger.
+
+A round with 13 questions or more has **Find a question** over them. Type a question's number to go to it, or words from its text to keep only the questions that have them; Enter opens the first one. While the list is filtered, the handles to drag questions are hidden.
 
 ## Check the quiz
 
-- A question without a text, a file or an answer is marked **Not finished**, and its card has a red edge and a red light. The round and the quiz show how many there are; select the message to open the first one.
+- A question without a text, a file or an answer is marked **Not finished**, and its card has a red edge and a red light. The round and the quiz show how many there are; select the message to open the first one. Point at **Not finished** to read what is missing, for example *Not finished: no option is marked correct.* The editor says the same at the top of the question until it is done.
+- **Time** takes 5 to 600 seconds and **Points** 0 to 100. A number outside that is set to the nearest limit, and a line under the field says so, for example *A time is 5 to 600 seconds, so it is 600.*
 - A long question, answer or explanation is never cut: the slide draws the texts smaller until all of them fit. The preview beside the editor shows the result.
 - Select **Preview** to see the questions as they will be played. **Show answer** shows the reveal.
 - Tiebreak questions that are not finished are counted too. The game plays only the finished ones.
@@ -252,7 +261,7 @@ For a long round, select **List** over the questions. Each question is then one 
 
 ## Keep the questions out of sight
 
-The questions of a round are blurred when you open the quiz, in case the players can see your screen. To read them, select the eye button (**Show the questions**) in the round's header, beside copy and delete. Select it again to blur them. A question you open is always readable in its editor.
+The questions of a round are blurred when you open the quiz, in case the players can see your screen. A line over them says *Questions are hidden — tap the eye to show*. To read them, select the eye button (**Show the questions**) in the round's header, beside copy and delete; the line goes away. Select it again to blur them. A question you open is always readable in its editor.
 
 ## Add music
 

@@ -27,10 +27,14 @@ Quizzes comes with six ready-made quizzes to try a game without typing anything:
 1. Open the quiz and select **Play**. To start in the middle, select the three dots (**More**) on a round or a question and then **Play from this round** or **Play from here**.
 2. On the title screen, select **Start**.
 3. On **Teams**, enter each team's name, or keep "Team 1" to "Team 4" (a long name is drawn smaller so that it fits; see [Long names](Heroes#long-names)). **Add team** adds a team; a game takes 1 to 12 teams and starts with 4 teams. To play by yourself, select **Play alone**; see [Play a quiz alone](Play-a-quiz-alone). If you want a hero for each team, see [Turn the heroes on](#turn-the-heroes-on).
-4. Select **Next** to go on. Each round shows its rules, its questions with their timer, the **Answers** one by one, the **Scores** and the **Leaderboard**. The game ends with the **Final result**, after a tiebreak when first place is shared.
-5. To leave, select the cross (**Back to the quiz**). The game is saved, and **Play** continues where you left it.
+4. Select **Next** to go on. Each round shows its rules, its questions with their timer, the **Answers** one by one, the **Scores** and the **Leaderboard**. The game ends with the **Final result**, after a tiebreak when first place is shared. To send the result to someone, select **Share result** under it; see [Share the result](#share-the-result).
+5. To leave, select the cross (**Back to the quiz**). In the middle of a game it asks first: **Leave the game?** with **Cancel** selected. The browser's or the phone's Back does the same; a second Back while it asks leaves, and when the menu or another window of the game is open, Back closes that first. An exported quiz has no Back of its own. The game is saved, and **Play** continues where you left it. A sample quiz's game is not kept: the question says so, and **Play** starts the sample from the beginning.
 
-When you open a game you left, a message says "Continuing your last game". To play from the beginning, select **Start again** on that message: it clears the points and goes back to the first screen.
+### Share the result
+
+On the **Final result**, **Share result** sits beside the thanks, under the podium. It opens your device's share menu with the result as text: the quiz's name, then the places on the podium with each team's points, and the Quizmage address. Played alone, the text says your points, for example "I scored 13 of 16 points in “Pub night”." The text has no link to the quiz itself. With the audience window open, the button is in the host panel; the audience window has none. In an exported quiz, a browser without a share menu copies the text and says "Result copied"; a browser that can do neither shows no button. When there is little room, the button shows only its icon.
+
+When you open a game you left, a message says "Continuing your last game". To play from the beginning, select **Start again** on that message: it clears the points and goes back to the first screen. On a phone the stage moves down while the message shows, so the message never covers the question's number, the timer or the points.
 
 If first place is shared at the end and the quiz has tiebreak questions, they are played first; see [Play a tiebreak](#play-a-tiebreak). Without them, or after you skip them or use them up, **A tie for first place** shows the teams that are level. Select **Winner** on one team or give it a point with the plus button.
 
@@ -40,7 +44,7 @@ The stage follows the theme you chose in **Settings**: a calm night sky in the d
 
 - **Where you are:** the question as "3/10" and the round as "Round 1/3", with the total dimmer.
 - **The timer:** seconds, or a clock such as "5:00" for a time over 99 seconds. A round's rules give whole minutes as minutes, for example "5 min per question".
-- **The answer:** each answer is one slide and one press of **Next**. The question stands at the top, smaller, and about a second later the answer comes in as the large text in the middle. The explanation shows in full under it; a long one is set smaller. If the question has a file with its answer (**Picture, audio or video with the answer (optional)**), that picture or clip takes the place of the question's own picture or clip.
+- **The answer:** each answer is one slide and one press of **Next**. The question stands at the top, smaller, and about a second later the answer comes in as the large text in the middle (in a game alone, at once). The explanation shows in full under it; a long one is set smaller. If the question has a file with its answer (**Picture, audio or video with the answer (optional)**), that picture or clip takes the place of the question's own picture or clip.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/play-a-quiz/answer-dark.png">
@@ -66,7 +70,7 @@ A clip that is longer than the time of its question plays from its start and sto
 
 After the answers of a round, the **Scores** screen lists all of them in short, for example "1 — A: Caterpillar", "2 — True", "3 — A cow". If the round shows all its answers at once (**Show the answers one by one** off), this screen is the only place they appear, and its title reads **Answers and scores**. On a computer or TV the list stands beside the points of each team; a long list is drawn smaller, so its last answers still show. On a phone the list comes first, and **Next** brings the points.
 
-Enter each team's points with the field or the plus and minus buttons. On a computer or TV the teams stand in one column up to six teams, and in two columns from seven teams on. With many teams the rows get lower and the buttons smaller, and a long name such as "Resident (12)" is drawn smaller so that it shows in full (see [Long names](Heroes#long-names)). Next to them, **Points in this round** shows what each question gives. To correct a round later, select **Scores** in the control bar or press S: a table shows every team's points per round, and you can change any number.
+Enter each team's points with the field or the plus and minus buttons. On a phone the keyboard's Next key, and Enter on a computer, go to the next team's field. Points are whole or half numbers: a number in between is counted to the nearest half, and a line over the field says so, for example "Counted as 2.5". In a standard round a team may get more than the round's points (a bonus); the line then says "More than the round's 5 points" so that you notice a typing mistake. A special round stops at its points. Text that is not a number is refused, with "Type a number from 0 to 999" over the field; an empty field counts as 0. On a computer or TV the teams stand in one column up to six teams, and in two columns from seven teams on. With many teams the rows get lower and the buttons smaller, and a long name such as "Resident (12)" is drawn smaller so that it shows in full (see [Long names](Heroes#long-names)). Next to them, **Points in this round** shows what each question gives, and "All questions: 5 points" what they give together (a special round: "Up to 10 points", its most). To correct a round later, select **Scores** in the control bar or press S: a table shows every team's points per round, and you can change any number.
 
 To start a break from the score screen, select **5 min**, **10 min** or **15 min** next to **Break**. During a break the stage shows the countdown, the standings so far (in one list, also with many teams) and the answers of the round that ended. If the quiz has music, the break plays its songs one after the other, never the same song twice in a row; pausing the break rests the music, and it stops when the break ends. The next break goes on where the last one stopped, with the same song at the same moment, also after you reload the page.
 
@@ -116,7 +120,7 @@ The following rules apply while you play:
 - With three teams or more, a team that misses while others score is out. It stays out and its row reads **Out**.
 - The host panel has the same fields, so you can enter the numbers there while the room watches the stage. Once the question counts, the hint under the rows goes away.
 - With **Questions run by themselves** on, each question starts its timer and moves to the answer screen when time is up. **Tiebreak!** waits for you.
-- To leave the shootout, select **Skip to the tie screen** on **Tiebreak!** or on a question or its answer. **A tie for first place** opens, and **Undo** on the message "Tiebreak questions skipped" takes the skip back for a few seconds. On the tie screen, **Play the tiebreak questions** goes back to the shootout with its marks.
+- To leave the shootout, select **Skip to the tie screen** on **Tiebreak!** or on a question or its answer. Once a team has won the tiebreak, the button is gone: **Next** goes on to the **Final result**, which names the team that won the tiebreak, or the team you named **Winner** on the tie screen. **A tie for first place** opens, and **Undo** on the message "Tiebreak questions skipped" takes the skip back for a few seconds. On the tie screen, **Play the tiebreak questions** goes back to the shootout with its marks.
 - If the questions are used up and teams are still level, **A tie for first place** opens for the teams that are still in. Select **Winner** on one team or give it a point.
 - If you go **Back** and change a mark or a score, the shootout follows: a tie that is gone passes the tiebreak over, and a decided shootout opens again.
 - The game is saved with its marks, so a reload continues on the same screen. **Start the game again** clears them.
@@ -177,7 +181,7 @@ The heroes play a scene each time you reach its screen. **Next** ends the scene 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/play-a-quiz/ceremony-dark.png">
-  <img src="images/play-a-quiz/ceremony-light.png" alt="The Final result: the duck holds the cup on the winner's block, the alien and the wizard on the next two, and a line tells the ceremony." width="640">
+  <img src="images/play-a-quiz/ceremony-light.png" alt="The Final result: the duck with the cup on the winner's block, the alien and the wizard beside it, a line on the ceremony and Share result." width="640">
 </picture>
 
 Every scene, with what each hero does, is in [Heroes](Heroes). When your device asks for reduced motion, a scene shows its end at once and no confetti falls. The heroes also play in the audience window and in an exported quiz.
@@ -202,13 +206,15 @@ The same bar is under the stage and, when the audience window is open, under the
 | **Start timer** / **Pause timer** | T | Starts or pauses the question's timer. |
 | **Restart timer** | R | Sets the timer back to the full time. |
 | **Start**, **Next** or **Play the clip** | Space, → or Page Down | Goes on. The button stays in the same place whatever it says. |
+| **Play again** | | On the **Final result**, in the main button's place: starts the game again from the title, as **Start the game again** in the menu does, and asks first. |
+| **Mute** | | Turns every sound of the game off or on: the music, the clips and the sound when time is up. Pressed while the sound is off. Only on a bar 900 pixels wide or more; everywhere it is the menu's first switch. |
 | **Black screen** | B | Covers the stage until you select it again or go on. |
 | **Scores** | S | Shows and corrects every round's points. |
-| **Open audience window** / **Close audience window** | | Shows the stage alone in a second window, or closes it. |
+| **Open audience window** / **Close audience window** | | Shows the stage alone in a second window, or closes it. Not in the bar of a phone; it is in the menu there. |
 | **Full screen** | F | Fills the screen with the stage. |
 | **Menu** | M | Every screen to jump to, the switches, a break, the language and the keys. |
 
-Two keys have no button in the bar: P plays or pauses the clip, and Z enlarges the picture or video. On a phone the bar keeps **Back to the quiz**, **Back**, the timer, the main button and **Menu**; the other tools are in the menu. A presentation clicker works: it sends the Page keys.
+Two keys have no button in the bar: P plays or pauses the clip, and Z enlarges the picture or video. A quick second tap on a button counts once, so a double tap on **Start** does not skip **Teams**. On a phone the bar keeps **Back to the quiz**, **Back**, the timer, the main button and **Menu**; the other tools are in the menu. While the sound is off, a small crossed-out speaker named **Sound off** shows in the stage's top right corner (not on an upright or small stage, such as a phone's, where every edge holds the screen's content), and where the bar has no **Mute** button it shows on the corner of **Menu**. Where a button's words do not fit, on a narrow phone, it shows only its arrow; its name stays the same for a screen reader and when you point at it. A presentation clicker works: it sends the Page keys.
 
 ## The menu
 
@@ -219,14 +225,15 @@ The menu, the scores, the break and every question that asks you to confirm open
   <img src="images/play-a-quiz/menu-light.png" alt="The player's menu with Go to: a tile for the start, the teams and each screen of the rounds History and Music." width="640">
 </picture>
 
-The menu has the following parts, from top to bottom:
+The menu has the following parts, from top to bottom. On a phone or tablet without a mouse the switches and **Language** come first, then **Pause the room** and the tools, **Go to** after them, and there is no **Keys**.
 
-- **Go to** jumps to any screen. In a long quiz only the round you are in shows its screens; select the number after a round's name to see the others.
+- **Go to** jumps to any screen. In a long quiz only the round you are in shows its screens; select the number after a round's name to see the others. After a jump, **Back to where I was** on the message "You went to another screen" takes you back for a few seconds, until you go on from that screen. Jumping past a round played alone counts its points; going back this way puts them back as they were.
+- **Mute** turns off the music, the clips and the sound when time is up, in this window and in the audience window. It is the first switch on every device.
 - **Questions run by themselves** starts the timer with each question and goes on to the next one when time is up. Turn it off to do both yourself.
 - **Sound when time is up** plays a soft sound when a question's time runs out. It is off until you turn it on.
 - **Heroes on stage** turns the heroes on or off. It is off to start with, and is the same setting as **Heroes** on **Teams**.
 - **Pause the room** has **Black screen** and **Break · 5 min**, **Break · 10 min** and **Break · 15 min**, which count down on the stage. While a break runs, **End the break** ends it. The timer and the clip wait meanwhile.
-- **Scores**, **Open audience window**, **Full screen** and **Back to the quiz**.
+- **Scores**, **Open audience window**, **Full screen** and **Back to the quiz**. On a phone or tablet a line says that the audience window is for a second screen, such as a TV.
 - **Language** switches the stage, the buttons and the menu between **English**, **Български** and **Deutsch (Beta)**, whatever language the quiz is in. The questions stay as you wrote them. The game stays where it is, and Quizmage remembers the choice for that quiz.
 - **Keys** lists every key.
 - **Start the game again** clears every team's points and goes back to the first screen. It asks first, keeps the team names, and **Undo** brings the game back for a few seconds.
@@ -243,7 +250,7 @@ The exported file is a copy of the quiz as it was. Export again after you change
 
 ## Use a host panel and an audience window
 
-With two screens, select **Open audience window** and move that window to the TV. Sound and video play in the audience window; if the browser wants a tap there first, it shows **Tap to play**.
+With two screens, select **Open audience window** and move that window to the TV. If you reload your own window, it takes the audience window back and the panel says "Audience window is open". If the audience window is closed, your window says "The audience window was closed" and shows the stage again. While your window reloads or is closed, the audience window says "Waiting for the host…"; once your window is closed for good, it says so. Sound and video play in the audience window; if the browser wants a tap there first, it shows **Tap to play**.
 
 Your own window becomes the **Host panel**. It has the following cards:
 
