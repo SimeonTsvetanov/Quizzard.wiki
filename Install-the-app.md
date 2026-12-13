@@ -4,15 +4,17 @@
 
 This guide shows you how to install Quizmage so it opens like an app, how to open a tool directly from its icon, how to share an AI assistant's answer to it on Android, and how Quizmage behaves without internet.
 
-## Install on Android or a computer, in Chrome or Edge
+## Install on Android or a computer
 
-1. Open [Quizmage](https://quizmage.com/) in Chrome or Edge.
+1. Open [Quizmage](https://quizmage.com/) in your browser.
 2. Go to **Menu** > **Install app**.
-3. Confirm the install in your browser's prompt.
+3. If your browser opens its own install window, confirm it there.
 
-If your browser doesn't offer the install, **Install app** opens a window with the steps for your browser: use its menu or the install icon in the address bar, and choose "Install". When Quizmage is installed, the menu item reads **Installed ✓**.
+**Install app** always opens **Install the app** with the steps for the browser you use, for example in Chrome on Android: tap ⋮, then "Install and create shortcut" (in older versions "Add to Home screen"), then "Install". If your browser shows no install window, follow these steps. When Quizmage is installed, you see **Installed ✓**, and the menu item reads **Installed ✓** too.
 
-If your browser offers the install, Quizmage can also show a note with an **Install** button when you are back on the home screen after a tool saved something. It never shows the note on top of a tool, and at most once in 30 days.
+In the browser built into another app, such as Instagram or Facebook, Quizmage cannot be installed: **Install the app** asks you to open the page in your phone's own browser first — Safari on iPhone or iPad, Chrome on Android.
+
+When your browser lets Quizmage be installed, the home screen shows a note **Install Quizmage as an app** with an **Install** button and a close button. The note shows only on the home screen, never on top of a tool, and stays until you select **Install** or close it. If you close it, or say no in your browser's install window, it does not come back for 30 days. **Menu** > **Install app** works at any time.
 
 ## Install on iPhone or iPad
 
@@ -45,9 +47,11 @@ When you are offline, a small **Offline — still works** label appears in the h
 
 ## Update Quizmage
 
-When an update is ready, Quizmage shows a note with a **Reload** button. Select **Reload** when it suits you. Quizmage never reloads by itself, and your data stays saved.
+Quizmage downloads an update in the background and puts it in by itself at a quiet moment, with nothing open: when you have opened it and not touched it yet, or on the home screen after a few seconds without a tap or when you switch away. It never reloads by itself inside a tool, while a quiz is played, or while a window or the menu is open: there a note **New version available** with a **Reload** button waits, and the update goes in when you are back on the home screen, or the next time you open Quizmage. When Quizmage is open in more than one tab or window, none of them reloads by itself: the note waits in each, and **Reload** in one puts the update in. Your data stays saved.
 
-To look for an update yourself, go to **Menu** > **Check for updates**. If there is a newer version, Quizmage loads it and reloads. If not, it says **You have the latest version** with the version number. Checking needs internet.
+After an update, a note says **Updated to** and the version number, with a **What's new** button that lists the changes.
+
+To look for an update yourself, go to **Menu** > **Check for updates**. One tap is enough: while the update downloads, a note says **Downloading the new version…**, and then Quizmage reloads into it. If the download takes more than two minutes, the note goes and Quizmage says the update comes once it is ready. If a **New version available** note is already waiting, **Check for updates** reloads into that update at once. If there is no update, it says **You have the latest version** with the version number. Checking needs internet.
 
 ## Related
 
