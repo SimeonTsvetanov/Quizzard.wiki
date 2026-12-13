@@ -18,13 +18,23 @@ The top bar shows one tab for each round, with its number and its points, and th
 3. Enter your team's answer on the first line. A long answer wraps onto more lines in its box, so you can read all of it.
 4. To add a line for the next question, select **Add an answer**. With a keyboard, you can use the Enter key on the last line instead.
 
+On a phone or a tablet, a tap on a line opens a writing panel that sits on top of the on-screen keyboard, with a title such as "Round 1 · Answer 3" and a large box for the answer. The line behind it follows as you type. Select **Next** (or the keyboard's Enter key) to go on to the next line; on the last line this adds a line. Select **Done** to close the panel. A tap on the dimmed sheet, the Escape key or your phone's Back button closes it too, and you stay on the answer sheet.
+
 To remove a line you added by mistake:
 
 1. Select the bin button next to **Add an answer** (**Remove answers**). Every line shows a red minus button.
 2. Select the red minus button on the line. A message with **Undo** shows for a few seconds.
 3. Select **Done**.
 
-A round always keeps one line. With a keyboard, the Backspace key on an empty line removes it too.
+A round always keeps one line. A line you empty stays on the sheet until you remove it this way.
+
+## Move an answer
+
+To put an answer in another place, for example when you wrote it on the wrong line, hold the line's number and drag it up or down. The answer moves with its mark and its points, the other lines make room, and the numbers are in order again when you let go. With a mouse, you can drag the number at once.
+
+Without dragging, select a line's number, then the number of the place where the answer goes. To cancel, select the same number again or press the Escape key. With a keyboard, move to a line's number with the Tab key and use the Up and Down arrow keys.
+
+You can't move answers while **Remove answers** is on.
 
 ## Mark the answers
 
@@ -32,6 +42,12 @@ A round always keeps one line. With a keyboard, the Backspace key on an empty li
 2. To take a mark back, select the same button again.
 
 The number at the end of a line is what the line brings: 0 when it is wrong, the round's points when it is right. A line you haven't marked shows what it would bring, and doesn't count yet. Near the top of the round, a text such as "3 of 4 right" counts the marked lines, and the number at the top right of the round adds up the points.
+
+## Hide your answers
+
+So that the team next to you can't read your phone, select the eye button next to **Answers** (**Hide answers**). The text of every answer is blurred, in every round. The marks, the points and the line numbers stay readable, and so does the answer you are writing. To show the answers again, select the eye button again.
+
+This browser remembers your choice, also when you close Quizmage. **Clear game** doesn't change it.
 
 ## Change the points
 
