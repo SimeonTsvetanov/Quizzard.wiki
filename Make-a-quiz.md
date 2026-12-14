@@ -14,13 +14,29 @@ A quiz is a deck of cards: its rounds are the stacks and its questions are the c
 ## Start a quiz
 
 1. On the home screen, select **Quizzes**. **Your quizzes** opens.
-2. Select **New quiz**. The quiz opens on the first question of its first round, **Round 1**, with the cursor in **Question**. It is called **New quiz** (**New quiz 2** when that name is taken).
-3. Enter the question, then its answer under **How it is answered**. The quiz can be played: select **Done**, and **Play** is on the quiz's page.
-4. Optional: on the quiz's page, change its name in **Quiz name**.
+2. Select **New quiz**. A small **New quiz** window opens, and the Quizmage wizard asks one thing at a time.
+3. **What is your quiz called?** **Quiz name** shows **New quiz** (**New quiz 2** when that name is taken), selected, so what you type replaces it. If you leave it empty, the quiz keeps that name. Under it, in **Quiz language**, choose the language the quiz is played in: **Български**, **English** or **Deutsch**. It starts on the language Quizmage is shown in.
+   <picture>
+     <source media="(prefers-color-scheme: dark)" srcset="images/make-a-quiz/new-quiz-dark.png">
+     <img src="images/make-a-quiz/new-quiz-light.png" alt="The New quiz window on a phone: the wizard asks What is your quiz called?, Quiz name Friday quiz, Quiz language English, and Cancel and Create." width="390">
+   </picture>
+4. Select **Create**, or press Enter in **Quiz name**. The quiz is kept at once, with one empty **Standard** round, **Round 1**.
+5. **What kind is the first round?** Select a kind. **Standard** suits most quizzes; you can add the other kinds later with **Add round**. Another kind takes the place of **Round 1**, so the quiz still has one round. The round opens: for **Standard**, select **Add question**; a special round comes ready to fill in.
+   <picture>
+     <source media="(prefers-color-scheme: dark)" srcset="images/make-a-quiz/first-round-dark.png">
+     <img src="images/make-a-quiz/first-round-light.png" alt="Step 2 of the New quiz window: What kind is the first round?, a hint, Standard marked, the four other kinds, and Back." width="390">
+   </picture>
+6. Enter the question, then its answer under **How it is answered**. The quiz can be played: select **Done**, and **Play** is on the quiz's page.
 
-The new quiz is kept from the first thing you type or choose in it. If you leave it before that — with Back, the home screen or by closing the page — it is not kept, so no empty quiz is left in **Your quizzes**.
+**Back** in the window goes back to the name, with what you typed; select **Next** to go on.
 
-Until a question has its text and its answer, the quiz's page shows **Add a question with its answer to play — with teams or alone.** in place of **Play**, **Preview** and **Export to play**. Select it to open the question that is not finished. The first time a quiz of yours can be played on this device, the quiz's page says **Your quiz is ready to play.** and a few stars fly out of **Play** for a moment; a tap or a key ends them, and with reduced motion only the line is shown.
+To close the window without making a quiz, select **Cancel** or **✕**, press Esc, select outside the window, or use Back before you select **Create**. Nothing is kept. Once the quiz is created, closing the window keeps it with one empty **Standard** round, **Round 1**, and its page opens.
+
+### Your first quiz
+
+The first time you make a quiz on this device and choose **Standard**, its first question opens at once in a simpler form: the wizard asks for a question and its answer, and only the kind, the question and the answer are shown. Time, points, music, the explanation, a file for the answer and the note for the host are under **More settings**. Select **Done**: the quiz's page opens, and the wizard points at **Round 1** for more questions (on a wide screen, where the round is already open beside the list, at **Add question**). **Skip for now** opens the quiz's page with the round still empty; so does leaving the question with nothing typed in it. After that, every question opens with all its settings. To get this help again, select **Show the tips again** in Help.
+
+Until a question has its text and its answer, the quiz's page shows **Add a question with its answer to play — with teams or alone.** in place of **Play**, **Preview** and **Export to play**. Select it to open the question that is not finished, or, while the quiz has no question, its first round with **Add question** ready. The first time a quiz of yours can be played on this device, the quiz's page says **Your quiz is ready to play.** and a few stars fly out of **Play** for a moment; a tap or a key ends them, and with reduced motion only the line is shown.
 
 To start from a ready-made quiz instead, select **Sample quizzes** (**Play a sample quiz** while you have none), pick one and select **Make my own copy**; see [Try a sample quiz](Play-a-quiz#try-a-sample-quiz).
 
@@ -66,7 +82,7 @@ Check the answers before you play: an assistant can get a fact wrong.
 
 ### Pictures
 
-**Pictures from free sources** is ticked to start with; untick it for a quiz without pictures. With the tick and two or more standard rounds, the assistant makes one standard round all of pictures and gives about one in four of the other questions a picture too, with the question or with its answer. With one standard round, about one in three of its questions gets a picture. **Write rounds with AI** and **Write questions with AI** ask for pictures in the same way.
+**Pictures from free sources** is ticked to start with; untick it for a quiz without pictures. With the tick and two or more standard rounds, the assistant makes one standard round all of pictures and gives about one in four of the other questions a picture too, with the question or with its answer. With one standard round, about one in three of its questions gets a picture. **Add a round with AI** asks for pictures in the same way for a standard round, and lets the assistant give some to a Safe; **Write questions with AI** asks for a picture for about one in four of the questions it adds.
 
 The assistant doesn't have to open a web page. It names what each picture shows in one of five ways, and Quizmage downloads the picture itself, from free sources only:
 
@@ -86,14 +102,14 @@ Every way to name a picture, the licence of each source and the exact numbers ar
 
 ### More rounds, more questions, a check of the answers
 
-- In a quiz, **Write rounds with AI** asks your assistant for new rounds; it sees the questions the quiz already has, so it does not repeat them. They are added after the quiz's rounds and before its tiebreak questions, and **Undo** takes them away again. While the quiz has fewer than 5 tiebreak questions it can play, it also asks for the ones that are missing; see [Tiebreak questions from the assistant](#tiebreak-questions-from-the-assistant).
+- In a quiz, **Add a round with AI** asks your assistant for one more round. First choose its **Kind of round** — **Standard**, **Golden pyramid**, **Safe**, **Make the quizmaster laugh** or **Free game**, as in **Add round** — then its topic and the settings of that kind, such as the number of questions and the time; you can change the kind at any time without losing what you typed. The assistant sees the questions the quiz already has, so it does not repeat them. The round is added after the quiz's rounds and before its tiebreak questions, together with 3 more tiebreak questions after the ones the quiz has; **Undo** takes back the round and exactly those questions. See [Tiebreak questions from the assistant](#tiebreak-questions-from-the-assistant).
 - In a standard round, **Write questions with AI** adds questions at the end of the round, with the round's time and points.
 - **Write tiebreak questions with AI** asks your assistant for tiebreak questions only. It is on the quiz while the quiz has fewer than 5 tiebreak questions it can play, and in the tiebreak questions next to **Add question**.
 - **Check the answers with AI** gives your assistant every question with its answer. Copy its answer and select **Paste**: each question it doubts — or a whole round, or the quiz — is listed with what is wrong and its suggestion, and **Open the question** takes you to the question. Nothing changes by itself.
 
 ### Tiebreak questions from the assistant
 
-**Make a quiz with AI** always asks for exactly 5 tiebreak questions, whatever you choose in the form. Each has a number as its answer that teams can estimate, such as a year, a count or a distance, and no points or picture. **Write rounds with AI** asks for the ones the quiz still lacks to have 5 it can play, and none when it has 5. **Write questions with AI** does not ask for them.
+**Make a quiz with AI** always asks for exactly 5 tiebreak questions, whatever you choose in the form. Each has a number as its answer that teams can estimate, such as a year, a count or a distance, and no points or picture. **Add a round with AI** asks for 3 more every time — the line **Also adds 3 tiebreak questions after the ones your quiz has.** says so before its button — and the assistant sees the quiz's tiebreak questions, so it does not repeat them. They fill the empty tiebreak questions first, then go after the others, which keep their places; a quiz without tiebreak questions gets them. When only fewer fit (50 at most), it asks for those, and when the answer brings fewer or none, the round is still added and the note under the quiz says so. **Write questions with AI** does not ask for them.
 
 **Write tiebreak questions with AI** asks for tiebreak questions alone, in the language of the quiz and without pictures. **New tiebreak questions** starts at the number the quiz lacks to have 5; with 5 already, it starts at 3, and you can choose 1 to 5. The assistant sees the quiz's rounds and tiebreak questions, so it does not repeat them. The new questions go into the empty tiebreak questions first, then after the others; a quiz without tiebreak questions gets them. The tiebreak questions open, and **Undo** puts them back as they were.
 
