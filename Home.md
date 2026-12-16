@@ -27,7 +27,7 @@ The following guides each cover one task:
 ## Reference
 
 - [Settings](Settings) — the home screen, the menu, the footer with its links to each tool's page and language, every option in **Settings** and the switches of the quiz player.
-- [Limits](Limits) — how many names, players, rounds, answers, questions and megabytes each tool takes.
+- [Limits](Limits) — how many names, players, rounds, answers, questions and megabytes each tool takes, and every number of Play online.
 - [Heroes](Heroes) — the ten heroes, how to switch them off and on, how a team gets one, and what they do on each screen of a game.
 - [Tiebreak questions](Tiebreak-questions) — when the shootout is played, how a question is decided, who wins, and how the **Number** answer reads a number.
 - [Pictures for a quiz made with AI](Pictures-for-a-quiz-made-with-AI) — every way an assistant can name a picture, where Quizmage downloads it from, its licence, and how many pictures are required.
