@@ -8,6 +8,7 @@
 - [Use the answer sheet](Use-the-answer-sheet)
 - [Make a quiz](Make-a-quiz)
 - [Play a quiz](Play-a-quiz)
+- [Play online](Play-online)
 - [Play a quiz alone](Play-a-quiz-alone)
 - [Install the app](Install-the-app)
 - [Back up and move your data](Back-up-and-move-your-data)

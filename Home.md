@@ -17,7 +17,8 @@ The following guides each cover one task:
 - [Keep score](Keep-score) — add players, change scores, read the leaderboard and share it as text.
 - [Use the answer sheet](Use-the-answer-sheet) — write your team's answers, mark them and count the points round by round.
 - [Make a quiz](Make-a-quiz) — let your AI assistant write it, or name it, add rounds of five kinds and questions with pictures, audio and video, add tiebreak questions, cut a clip, save and print it.
-- [Play a quiz](Play-a-quiz) — try a sample quiz, run yours in Quizmage, with heroes if you switch them on, settle a tie with a shootout, play on a TV from one file, or use a host panel with a window for the audience.
+- [Play a quiz](Play-a-quiz) — try a sample quiz, run yours in Quizmage, with a hero for every team, settle a tie with a shootout, play on a TV from one file, or use a host panel with a window for the audience.
+- [Play online](Play-online) (beta) — the teams join with a PIN or a QR code and answer on their own phones.
 - [Play a quiz alone](Play-a-quiz-alone) — keep one team, tap or type your answers on the slide, mark the typed ones and read your result.
 - [Install the app](Install-the-app) — open Quizmage like an app, with shortcuts to the tools, without internet, and as a place to share an assistant's answer to on Android.
 - [Back up and move your data](Back-up-and-move-your-data) — save everything to one file, load it on another device, move from the old Quizzard address or delete it.
@@ -27,7 +28,7 @@ The following guides each cover one task:
 
 - [Settings](Settings) — the home screen, the menu, the footer with its links to each tool's page and language, every option in **Settings** and the switches of the quiz player.
 - [Limits](Limits) — how many names, players, rounds, answers, questions and megabytes each tool takes.
-- [Heroes](Heroes) — the ten heroes, how to switch them on, how a team gets one, and what they do on each screen of a game.
+- [Heroes](Heroes) — the ten heroes, how to switch them off and on, how a team gets one, and what they do on each screen of a game.
 - [Tiebreak questions](Tiebreak-questions) — when the shootout is played, how a question is decided, who wins, and how the **Number** answer reads a number.
 - [Pictures for a quiz made with AI](Pictures-for-a-quiz-made-with-AI) — every way an assistant can name a picture, where Quizmage downloads it from, its licence, and how many pictures are required.
 
