@@ -169,7 +169,7 @@ Each team has a hero drawn at random, and a name you never typed becomes its her
 
 To give a team another hero, follow these steps. The heroes must be on.
 
-1. On **Teams**, select the hero of the team. The **Choose a hero** window opens with the ten heroes, and the team's own is marked "chosen".
+1. On **Teams**, select the hero of the team. The **Choose a hero** window opens with the twelve heroes, and the team's own is marked "chosen".
 2. Select the hero you want. With a keyboard, use the arrow keys to move between the heroes, and Enter or Space to choose.
 3. Optional: to close the window without a change, select the cross or press Esc.
 
@@ -285,6 +285,6 @@ The control bar under the panel is the same as under the stage.
 - [Make a quiz](Make-a-quiz)
 - [Play a quiz alone](Play-a-quiz-alone): answer on the slide and let Quizmage count the points
 - [Tiebreak questions](Tiebreak-questions): when they are played, how a question is decided and how a number is read
-- [Heroes](Heroes): the ten heroes and what they do on each screen
+- [Heroes](Heroes): the twelve heroes and what they do on each screen
 - [Limits](Limits): teams, points and file sizes
 - [Quizmage user documentation](Home)
