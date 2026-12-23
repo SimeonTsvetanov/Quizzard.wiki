@@ -7,6 +7,7 @@
 - [Keep score](Keep-score)
 - [Use the answer sheet](Use-the-answer-sheet)
 - [Make a quiz](Make-a-quiz)
+- [Connect an assistant](Connect-an-assistant)
 - [Play a quiz](Play-a-quiz)
 - [Play online](Play-online)
 - [Play a quiz alone](Play-a-quiz-alone)
